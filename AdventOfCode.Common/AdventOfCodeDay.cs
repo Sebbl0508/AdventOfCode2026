@@ -3,7 +3,7 @@ namespace AdventOfCode.Common;
 public abstract class AdventOfCodeDay {
     protected readonly string InputString;
     protected readonly byte[] InputBytes;
-    protected string ClassName;
+    protected readonly string ClassName;
     
     public AdventOfCodeDay(string inputPath) {
         InputString = File.ReadAllText(inputPath);
