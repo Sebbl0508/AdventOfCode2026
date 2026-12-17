@@ -1,8 +1,10 @@
 ﻿using System.Reflection;
 using AdventOfCode.Common;
 
-internal class Program {
-    enum RunMode {
+namespace AdventOfCode.Y2026;
+
+internal static class Program {
+    private enum RunMode {
         Normal,
         Example,
     }
