@@ -10,7 +10,9 @@
             "request": "launch",
             "program": "${command:dotrush.activeTargetPath}",
             "cwd": "${workspaceFolder}",
-            "preLaunchTask": "dotrush: Build"
+            "preLaunchTask": "dotrush: Build",
+            "internalConsoleOptions": "openOnSessionStart",
+            "justMyCode": false
         },
         {
             "name": ".NET Core Debugger (attach)",
